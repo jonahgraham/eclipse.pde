@@ -270,9 +270,10 @@ public class ProjectTypeContainerTests extends CompatibilityTest {
 			pkgSet.add(pkg);
 		}
 
-		// Both packages from different source folders should be found
+		// All packages from different source folders should be found
 		assertTrue("Missing package test.pkg1 from src1 folder", pkgSet.contains("test.pkg1")); //$NON-NLS-1$ //$NON-NLS-2$
 		assertTrue("Missing package test.pkg2 from src2 folder", pkgSet.contains("test.pkg2")); //$NON-NLS-1$ //$NON-NLS-2$
+		assertTrue("Missing package test.pkg3 from src3 folder", pkgSet.contains("test.pkg3")); //$NON-NLS-1$ //$NON-NLS-2$
 
 		// Verify we can find types from both source folders
 		IApiTypeRoot type1 = container.findTypeRoot("test.pkg1.TestClass1"); //$NON-NLS-1$
